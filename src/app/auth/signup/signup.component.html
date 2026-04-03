@@ -1,0 +1,56 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="auth-header">
+      <div class="logo-box">P</div>
+      <h2>Create Account</h2>
+      <p>Join PromptPal to start intelligent conversations</p>
+    </div>
+
+    <div *ngIf="errorMessage" class="error-banner">
+      {{ errorMessage }}
+    </div>
+
+    <div class="auth-form">
+      <div class="input-group">
+        <label>Full Name</label>
+        <div class="input-wrapper">
+          <span class="prefix-icon">👤</span>
+          <input type="text" placeholder="John Doe" [(ngModel)]="fullName">
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Email Address</label>
+        <div class="input-wrapper">
+          <span class="prefix-icon">📧</span>
+          <input type="email" placeholder="name@example.com" [(ngModel)]="email">
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Username</label>
+        <div class="input-wrapper">
+          <span class="prefix-icon"><span class="prefix-icon">&#64;</span></span>
+          <input type="text" placeholder="username" [(ngModel)]="username">
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <div class="input-wrapper">
+          <span class="prefix-icon">🔒</span>
+          <input type="password" placeholder="••••••••" [(ngModel)]="password">
+        </div>
+      </div>
+
+      <button class="signup-btn" (click)="onSignup()" [disabled]="isLoading">
+        <span *ngIf="!isLoading">Create Free Account</span>
+        <div *ngIf="isLoading" class="spinner"></div>
+      </button>
+    </div>
+
+    <div class="auth-footer">
+      <p>Already have an account? <a routerLink="/login">Sign In</a></p>
+    </div>
+  </div>
+</div>

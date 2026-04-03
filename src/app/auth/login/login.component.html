@@ -1,0 +1,48 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="auth-header">
+      <div class="logo-box">P</div>
+      <h2>Welcome Back</h2>
+      <p>Enter your details to access your chats</p>
+    </div>
+
+    <div *ngIf="errorMessage" class="error-banner">
+      {{ errorMessage }}
+    </div>
+
+    <div class="auth-form">
+      <div class="input-group">
+        <label>Username</label>
+        <div class="input-wrapper">
+          <span class="prefix-icon">👤</span>
+          <input type="text" placeholder="Enter your username" [(ngModel)]="username">
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <div class="input-wrapper">
+          <span class="prefix-icon">🔒</span>
+          <input type="password" placeholder="••••••••" [(ngModel)]="password">
+        </div>
+      </div>
+
+      <div class="auth-actions">
+        <label class="remember-me">
+          <input type="checkbox"> Remember me
+        </label>
+        <a class="forgot-link">Forgot Password?</a>
+      </div>
+
+      <button class="login-btn" (click)="onLogin()" [disabled]="isLoading || !username || !password">
+        <span *ngIf="!isLoading">Sign In</span>
+        <div *ngIf="isLoading" class="spinner"></div>
+      </button>
+    </div>
+
+    <div class="auth-footer">
+      Don't have an account? 
+      <a [routerLink]="['/signup']" class="signup-link">Create Account</a>
+    </div>
+  </div>
+</div>

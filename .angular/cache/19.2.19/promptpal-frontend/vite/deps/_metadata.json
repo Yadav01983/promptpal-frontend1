@@ -1,0 +1,79 @@
+{
+  "hash": "8d69dd9c",
+  "configHash": "8c1f172e",
+  "lockfileHash": "3982c13a",
+  "browserHash": "0cb2254c",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "5201c705",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "41750382",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "bd65328e",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "6cc11942",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "40442ff2",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "19e7d00e",
+      "needsInterop": false
+    },
+    "jspdf": {
+      "src": "../../../../../../node_modules/jspdf/dist/jspdf.es.min.js",
+      "file": "jspdf.js",
+      "fileHash": "956b3026",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "purify.es-GIQICOTZ": {
+      "file": "purify__es-GIQICOTZ.js"
+    },
+    "index.es-TLIIYL3H": {
+      "file": "index__es-TLIIYL3H.js"
+    },
+    "chunk-KDKQ7WB7": {
+      "file": "chunk-KDKQ7WB7.js"
+    },
+    "chunk-PEGYJG74": {
+      "file": "chunk-PEGYJG74.js"
+    },
+    "chunk-ONRR7P7N": {
+      "file": "chunk-ONRR7P7N.js"
+    },
+    "chunk-4WM6JV7T": {
+      "file": "chunk-4WM6JV7T.js"
+    },
+    "chunk-IMORNCZF": {
+      "file": "chunk-IMORNCZF.js"
+    },
+    "html2canvas.esm-ZNF64ISW": {
+      "file": "html2canvas__esm-ZNF64ISW.js"
+    },
+    "chunk-TXDUYLVM": {
+      "file": "chunk-TXDUYLVM.js"
+    }
+  }
+}

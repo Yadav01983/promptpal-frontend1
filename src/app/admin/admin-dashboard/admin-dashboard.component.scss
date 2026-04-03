@@ -1,0 +1,68 @@
+// Main Container
+.container {
+  padding-bottom: 50px;
+  max-width: 1200px;
+}
+
+// Stats Cards Styling
+.card {
+  transition: all 0.3s ease; // Smooth animation
+  border-radius: 12px;
+  
+  &:hover {
+    transform: translateY(-8px); // Thoda zyada jump effect
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+  }
+}
+
+// Stats Specific Styles
+.bg-primary { background: linear-gradient(45deg, #0d6efd, #0b5ed7) !important; }
+.bg-success { background: linear-gradient(45deg, #198754, #157347) !important; }
+
+// Table Styling
+.table {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border-collapse: separate;
+  border-spacing: 0;
+
+  thead {
+    background-color: #f8f9fa;
+    th {
+      padding: 18px 20px;
+      color: #6c757d;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      border-bottom: 2px solid #e9ecef;
+    }
+  }
+
+  tbody {
+    td {
+      padding: 16px 20px;
+      border-bottom: 1px solid #f0f0f0;
+      color: #333;
+    }
+    
+    tr:last-child td {
+      border-bottom: none;
+    }
+    
+    tr:hover {
+      background-color: #fcfcfc;
+    }
+  }
+}
+
+// Badges (Username ke liye)
+.badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .display-5 { font-size: 1.8rem; }
+  .card-body { padding: 1.5rem; }
+}
